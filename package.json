@@ -1,0 +1,20 @@
+{
+    "name": "agentic-iot-backend",
+    "version": "1.0.0",
+    "description": "MERN Backend for Agentic AI IoT Security System",
+    "main": "src/app.js",
+    "scripts": {
+        "start": "node src/app.js",
+        "dev": "nodemon src/app.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "mongoose": "^8.0.3",
+        "socket.io": "^4.6.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.2"
+    }
+}
